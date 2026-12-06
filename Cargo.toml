@@ -1,0 +1,10 @@
+[package]
+name = "pinkyc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "pinky"
+path = "src/main.rs"
