@@ -36,8 +36,8 @@ The build command replaces an existing `.pbc` file at that path.
 
 ## Make a dragon
 
-The bundled [dragon curve program](./dragon.pinky) prints
-an SVG you can open in a browser:
+The bundled [dragon curve program](./dragon.pinky) creates
+an [SVG](dragon.svg) you can open in a browser:
 
 ```sh
 pinky run dragon.pinky > dragon.svg
